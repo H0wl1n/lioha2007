@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FitLife — Фитнес онлайн</title>
+<style>
+:root{
+  --bg:#f8fafc;
+  --dark:#0f172a;
+  --gray:#64748b;
+  --green:#22c55e;
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:system-ui,-apple-system,Segoe UI,sans-serif;
+  background:var(--bg);
+  color:var(--dark);
+}
+section{padding:80px 20px}
+header{
+  background:
+    linear-gradient(135deg,rgba(2,6,23,.8),rgba(15,23,42,.8)),
+    url('https://images.unsplash.com/photo-1554284126-aa88f22d8b74?auto=format&fit=crop&w=1600&q=80') center/cover;
+  color:#fff;
+  text-align:center;
+}
+h1{font-size:52px;margin-bottom:10px}
+h2{font-size:32px;margin-bottom:40px}
+p{color:var(--gray);font-size:18px}
+
+.btn{
+  display:inline-block;
+  padding:14px 32px;
+  background:var(--green);
+  color:#fff;
+  border-radius:999px;
+  text-decoration:none;
+  font-weight:600;
+  transition:.3s;
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 25px rgba(34,197,94,.4)}
+
+.grid{
+  max-width:1100px;
+  margin:auto;
+  display:grid;
+  gap:24px;
+  grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+}
+
+.card{
+  background:#fff;
+  padding:28px;
+  border-radius:18px;
+  box-shadow:0 10px 30px rgba(15,23,42,.08);
+  text-align:center;
+  font-weight:600;
+}
+
+.card img{
+  width:100%;
+  height:160px;
+  object-fit:cover;
+  border-radius:14px;
+  margin-bottom:16px;
+}
+
+.stats .card{font-size:22px}
+
+footer{
+  background:#020617;
+  color:#94a3b8;
+  text-align:center;
+  padding:24px;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <section>
+    <h1>FitLife</h1>
+    <p style="color:#cbd5f5">Онлайн-фитнес для дома и зала</p><br>
+    <a class="btn" href="#plans">Начать</a>
+  </section>
+</header>
+
+<section>
+  <h2 align="center">Как это работает</h2>
+  <div class="grid">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1599058917212-d750089bc07e?auto=format&fit=crop&w=800&q=80">
+      Выбираешь программу
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=800&q=80">
+      Тренируешься онлайн
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1549576490-b0b4831ef60a?auto=format&fit=crop&w=800&q=80">
+      Получаешь результат
+    </div>
+  </div>
+</section>
+
+<section class="stats">
+  <div class="grid">
+    <div class="card">🏆 5000+ учеников</div>
+    <div class="card">💪 120 тренировок</div>
+    <div class="card">⏱ 24/7 доступ</div>
+  </div>
+</section>
+
+<section id="plans">
+  <h2 align="center">Тарифы</h2>
+  <div class="grid">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1579758629938-03607ccdbaba?auto=format&fit=crop&w=800&q=80">
+      Базовый
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=800&q=80">
+      Про
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1605296867304-46d5465a13f1?auto=format&fit=crop&w=800&q=80">
+      Премиум
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2 align="center">Отзывы</h2>
+  <div class="grid">
+    <div class="card">⭐️⭐️⭐️⭐️⭐️<br>Анна: Минус 8 кг за 3 месяца</div>
+    <div class="card">⭐️⭐️⭐️⭐️⭐️<br>Игорь: Набрал мышечную массу</div>
+    <div class="card">⭐️⭐️⭐️⭐️⭐️<br>Мария: Тренируюсь дома</div>
+  </div>
+</section>
+
+<section>
+  <h2 align="center">Частые вопросы</h2>
+  <div class="grid">
+    <div class="card">❓ Подойдет ли новичкам?<br><small>Да, есть программы с нуля</small></div>
+    <div class="card">❓ Нужен ли инвентарь?<br><small>Нет, можно без оборудования</small></div>
+    <div class="card">❓ Сколько времени тренировка?<br><small>20–45 минут</small></div>
+  </div>
+</section>
+
+<section align="center">
+  <h2>Начни сегодня</h2>
+  <a class="btn" href="#">Записаться</a>
+</section>
+
+<footer>© 2025 FitLife</footer>
+</body>
+</html>
